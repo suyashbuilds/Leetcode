@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/suyashbuilds/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0087-scramble-string](https://github.com/suyashbuilds/Leetcode/tree/master/0087-scramble-string) |
 | [0115-distinct-subsequences](https://github.com/suyashbuilds/Leetcode/tree/master/0115-distinct-subsequences) |
+| [0168-excel-sheet-column-title](https://github.com/suyashbuilds/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0301-remove-invalid-parentheses](https://github.com/suyashbuilds/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0459-repeated-substring-pattern](https://github.com/suyashbuilds/Leetcode/tree/master/0459-repeated-substring-pattern) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/suyashbuilds/Leetcode/tree/master/0521-longest-uncommon-subsequence-i) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/suyashbuilds/Leetcode/tree/master/0070-climbing-stairs) |
+| [0168-excel-sheet-column-title](https://github.com/suyashbuilds/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/suyashbuilds/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/suyashbuilds/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/suyashbuilds/Leetcode/tree/master/0507-perfect-number) |
