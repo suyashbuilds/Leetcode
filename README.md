@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suyashbuilds/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/suyashbuilds/Leetcode/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/suyashbuilds/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/suyashbuilds/Leetcode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/suyashbuilds/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3524-find-x-value-of-array-i](https://github.com/suyashbuilds/Leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/suyashbuilds/Leetcode/tree/master/3665-twisted-mirror-path-count) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/suyashbuilds/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/suyashbuilds/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/suyashbuilds/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/suyashbuilds/Leetcode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/suyashbuilds/Leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Hash Table
 |  |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/suyashbuilds/Leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/suyashbuilds/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2942-find-words-containing-character](https://github.com/suyashbuilds/Leetcode/tree/master/2942-find-words-containing-character) |
+| [2957-remove-adjacent-almost-equal-characters](https://github.com/suyashbuilds/Leetcode/tree/master/2957-remove-adjacent-almost-equal-characters) |
 | [3498-reverse-degree-of-a-string](https://github.com/suyashbuilds/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/suyashbuilds/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/suyashbuilds/Leetcode/tree/master/4106-find-mismatched-segments-between-two-strings) |
