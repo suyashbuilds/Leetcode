@@ -1,0 +1,23 @@
+class Solution {
+public:
+    // bool solve(char a, char b){
+    //     return (abs(a-b) <= 1);
+    // }
+    string resultingString(string s) {
+        
+        int n = s.size();
+        string ans = "";
+
+        for(auto &ch : s){
+            if(!ans.empty()){
+                int diff = abs(ans.back() - ch);
+                if(diff == 1 || diff == 25){
+                    ans.pop_back();
+                    continue;
+                }
+            }
+            ans.push_back(ch);
+        }
+        return ans;
+    }
+};
