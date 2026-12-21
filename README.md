@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/suyashbuilds/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0665-non-decreasing-array](https://github.com/suyashbuilds/Leetcode/tree/master/0665-non-decreasing-array) |
 | [0705-design-hashset](https://github.com/suyashbuilds/Leetcode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/suyashbuilds/Leetcode/tree/master/0706-design-hashmap) |
 | [0881-boats-to-save-people](https://github.com/suyashbuilds/Leetcode/tree/master/0881-boats-to-save-people) |
 | [0931-minimum-falling-path-sum](https://github.com/suyashbuilds/Leetcode/tree/master/0931-minimum-falling-path-sum) |
 | [0983-minimum-cost-for-tickets](https://github.com/suyashbuilds/Leetcode/tree/master/0983-minimum-cost-for-tickets) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/suyashbuilds/Leetcode/tree/master/0041-first-missing-positive) |
 | [0705-design-hashset](https://github.com/suyashbuilds/Leetcode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/suyashbuilds/Leetcode/tree/master/0706-design-hashmap) |
 | [1202-smallest-string-with-swaps](https://github.com/suyashbuilds/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/suyashbuilds/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/suyashbuilds/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/suyashbuilds/Leetcode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/suyashbuilds/Leetcode/tree/master/0706-design-hashmap) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/suyashbuilds/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Depth-First Search
 |  |
@@ -500,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/suyashbuilds/Leetcode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/suyashbuilds/Leetcode/tree/master/0706-design-hashmap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/suyashbuilds/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -522,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/suyashbuilds/Leetcode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/suyashbuilds/Leetcode/tree/master/0706-design-hashmap) |
 | [3934-smallest-unique-subarray](https://github.com/suyashbuilds/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Divide and Conquer
 |  |
